@@ -27,4 +27,8 @@ Clone the repository and install in editable mode:
 git clone https://github.com/Swarup-Bhattarai/PyTexPNG
 cd PyTexPng
 pip install -e .
+```
+
+**CURRENTLY UNDER DEVELOPMENT. PLEASE HESITATE TO CONTACT**
+
 
